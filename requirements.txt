@@ -1,0 +1,3 @@
+# minimal for the demo
+requests
+python-dotenv

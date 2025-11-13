@@ -1,0 +1,5 @@
+print("DEBUG STARTED")
+print("Ready for input...")
+m = input("Type something and press Enter: ")
+print("You typed:", m)
+input("Press Enter to finish > ")
